@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.body {
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+}
+.blue {
+  color: blue;
+}
+.red {
+  color: red;
+}
+.orange {
+  color: orange;
+}
+.yellow {
+  color: yellow;
+}
+.purple {
+  color: purple;
+}
+.green {
+  color: greenyellow;
+}
+.subHeader {
+  text-align: center;
+  font-family: cursive;
+  font-weight: 700;
+}
+.container {
+  height: 100%;
+  width: 100%;
+  margin: 50px 0;
+  align-items: center;
+}
+.ctns {
+  border: 2px solid blueviolet;
+  margin: 60px;
+  height: 50%;
+  padding: 10px;
+  border-radius: 5px;
+  background: blueviolet;
+}
+.subContainer {
+  border: 5px solid blueviolet;
+  border-radius: 5px;
+}
+
+.inputSection {
+  padding: 4px;
+}
+
+.inputSection input {
+  width: 100%;
+  height: 50px;
+}
+
+.buttons {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.buttons button {
+  height: 50px;
+  margin: 4px;
+  border: none;
+  cursor: pointer;
+}
+.buttons button:hover {
+  background-color: rgb(121, 228, 121);
+}
+.buttons .symbols:hover {
+  background-color: orange;
+}
+.buttons .clear:hover {
+  background-color: red;
+}
+.buttons .equal:hover {
+  background-color: rgb(92, 11, 213);
+}
